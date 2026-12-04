@@ -1,0 +1,110 @@
+Shape: (891, 20) | Overall survival rate: 38.4%
+
+Summary statistics:
+          Age    Fare   SibSp   Parch  Family_Size
+count  891.00  891.00  891.00  891.00       891.00
+mean    29.14   32.69    0.52    0.38         1.90
+std     13.49   49.61    1.10    0.81         1.61
+min      0.40    4.01    0.00    0.00         1.00
+25%     21.00    7.92    0.00    0.00         1.00
+50%     26.00   14.50    0.00    0.00         1.00
+75%     36.75   31.28    1.00    0.00         2.00
+max     80.00  512.33    8.00    6.00        11.00
+
+Skewness -> Fare: 4.79, Age: 0.47
+
+Survival by Sex:
+        rate    n
+Sex              
+female  74.2  314
+male    18.9  577
+
+Survival by Class:
+        rate    n
+Pclass           
+1       63.0  216
+2       47.3  184
+3       24.2  491
+
+Survival by AgeBand:
+         rate    n
+AgeBand           
+0-12     58.0   69
+13-18    42.9   70
+19-35    38.3  358
+36-60    40.0  195
+60+      22.7   22
+
+Survival by Family:
+             rate    n
+FamilyGroup           
+Alone        30.4  537
+2-4 members  57.9  292
+5+ members   16.1   62
+
+Survival by Port:
+             rate    n
+Embarked              
+Cherbourg    55.4  168
+Queenstown   39.0   77
+Southampton  33.9  646
+
+Survival by Title:
+        rate    n
+Title            
+Master  57.5   40
+Miss    70.3  185
+Mr      15.8  519
+Mrs     79.7  128
+Other   26.3   19
+
+Survival by Class x Sex:
+Sex     female  male
+Pclass              
+1         96.8  36.9
+2         92.1  15.7
+3         50.0  13.5
+
+Survival by cabin recorded:
+CabinKnown
+False    30.0
+True     66.7
+
+Class mix by port (%):
+Pclass          1     2     3
+Embarked                     
+Cherbourg    50.6  10.1  39.3
+Queenstown    2.6   3.9  93.5
+Southampton  20.0  25.4  54.6
+
+Median fare by class:
+Pclass
+1    61.98
+2    15.02
+3     8.05
+
+Mean observed age by class:
+Pclass
+1    38.2
+2    29.9
+3    25.1
+
+Fare outliers (IQR rule, > 66.32): 116 passengers (13.0%)
+Top fares:
+                              Name  Pclass   Fare  Survived
+                  Ward, Miss. Anna       1 512.33         1
+Cardeza, Mr. Thomas Drake Martinez       1 512.33         1
+            Lesurer, Mr. Gustave J       1 512.33         1
+    Fortune, Mr. Charles Alexander       1 263.00         0
+
+Largest families (size >= 8): survival = 0% (n=13)
+Survival where age was missing: 29.4% vs observed: 40.6%
+
+Correlation with Survived:
+Survived       1.000
+Pclass        -0.338
+Age           -0.063
+Fare           0.250
+SibSp         -0.035
+Parch          0.082
+Family_Size    0.017
